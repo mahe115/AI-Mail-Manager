@@ -122,6 +122,7 @@ class EmailPriorityQueue:
                     
                     if success:
                         task.status = EmailStatus.COMPLETED
+                        task.error_message = None
                         self._completed_tasks[email_id] = task
                         self._stats['total_processed'] += 1
                         
@@ -133,7 +134,7 @@ class EmailPriorityQueue:
                     else:
                         task.status = EmailStatus.FAILED
                         task.error_message = error_message
-                        self._failed_tasks[email_id] = task
+                        # Preserve the cumulative failed-attempt statistic.
                         self._stats['total_failed'] += 1
                         
                         # Retry logic
@@ -150,6 +151,8 @@ class EmailPriorityQueue:
                             
                             logger.info(f"Email {email_id} scheduled for retry ({task.retry_count}/{task.max_retries})")
                         else:
+                            # Only terminal failures belong in the failed-task list.
+                            self._failed_tasks[email_id] = task
                             logger.error(f"Email {email_id} failed after {task.max_retries} retries")
                     
                     return True
@@ -196,7 +199,7 @@ class EmailPriorityQueue:
             ]
     
     def get_failed_tasks(self, limit: int = 10) -> List[Dict]:
-        """Get recently failed tasks"""
+        """Get recently failed tasks that exhausted their retry budget."""
         with self._lock:
             failed_list = list(self._failed_tasks.values())
             failed_list.sort(key=lambda x: x.processing_completed, reverse=True)
