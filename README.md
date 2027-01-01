@@ -1,5 +1,7 @@
 # 🤖 AI-Mail-Manager (AI-Powered  Mail Communication Assistant)
 
+> **Evaluation note:** The earlier 70% response-time reduction is an unverified historical claim; the 1,000+ monthly emails figure is a design target. See [reproducible offline retrieval results and paired response timing protocol](evaluation/README.md).
+
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-3.0.0-green.svg)](https://flask.palletsprojects.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28.1-red.svg)](https://streamlit.io)
