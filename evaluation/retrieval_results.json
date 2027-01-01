@@ -1,0 +1,305 @@
+{
+  "labeled_queries": 20,
+  "out_of_domain_queries": 4,
+  "hit_at_1": 0.85,
+  "hit_at_3": 0.95,
+  "mrr_at_3": 0.8916666666666666,
+  "positive_score_hit_at_1": 0.8,
+  "positive_score_hit_at_3": 0.8,
+  "positive_score_mrr_at_3": 0.8,
+  "out_of_domain_nonempty_rate": 1.0,
+  "out_of_domain_positive_score_rate": 0.0,
+  "knowledge_documents": 5,
+  "retrieval_latency_median_ms": 0.17470299997057737,
+  "implementation": "SimpleRAGService keyword fallback",
+  "rows": [
+    {
+      "query": "forgot password login",
+      "expected": "Account Access Issues",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.6666666666666666
+    },
+    {
+      "query": "account email access problem",
+      "expected": "Account Access Issues",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.75
+    },
+    {
+      "query": "locked out of my profile",
+      "expected": "Account Access Issues",
+      "rank": 1,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "query": "reset password",
+      "expected": "Account Access Issues",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.5
+    },
+    {
+      "query": "billing invoice charges",
+      "expected": "Billing Questions",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Billing Questions",
+        "Account Access Issues",
+        "Technical Support"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "update payment methods",
+      "expected": "Billing Questions",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Billing Questions",
+        "Account Access Issues",
+        "Technical Support"
+      ],
+      "top_score": 0.6666666666666666
+    },
+    {
+      "query": "recent transactions dashboard",
+      "expected": "Billing Questions",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Billing Questions",
+        "Account Access Issues",
+        "Technical Support"
+      ],
+      "top_score": 0.6666666666666666
+    },
+    {
+      "query": "charged twice",
+      "expected": "Billing Questions",
+      "rank": 2,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "query": "technical error browser",
+      "expected": "Technical Support",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Technical Support",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "bug reproduce issue",
+      "expected": "Technical Support",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Technical Support",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "application crashes on launch",
+      "expected": "Technical Support",
+      "rank": 3,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.25
+    },
+    {
+      "query": "steps to reproduce",
+      "expected": "Technical Support",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Technical Support",
+        "Billing Questions",
+        "Feature Requests"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "feature request improvement",
+      "expected": "Feature Requests",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Feature Requests",
+        "Refund Policy",
+        "Account Access Issues"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "product suggestion",
+      "expected": "Feature Requests",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Feature Requests",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "please add dark mode",
+      "expected": "Feature Requests",
+      "rank": null,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.25
+    },
+    {
+      "query": "new feature requirements",
+      "expected": "Feature Requests",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Feature Requests",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 0.3333333333333333
+    },
+    {
+      "query": "refund policy money",
+      "expected": "Refund Policy",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Refund Policy",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "refund order number",
+      "expected": "Refund Policy",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Refund Policy",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "eligible refund business days",
+      "expected": "Refund Policy",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Refund Policy",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 1.0
+    },
+    {
+      "query": "want my money back",
+      "expected": "Refund Policy",
+      "rank": 1,
+      "positive_rank": 1,
+      "retrieved": [
+        "Refund Policy",
+        "Account Access Issues",
+        "Billing Questions"
+      ],
+      "top_score": 0.25
+    },
+    {
+      "query": "astronomy telescope galaxies",
+      "expected": null,
+      "rank": null,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "query": "football tournament scores",
+      "expected": null,
+      "rank": null,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "query": "vegetable soup recipe",
+      "expected": null,
+      "rank": null,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "query": "train station timetable",
+      "expected": null,
+      "rank": null,
+      "positive_rank": null,
+      "retrieved": [
+        "Account Access Issues",
+        "Billing Questions",
+        "Technical Support"
+      ],
+      "top_score": 0.0
+    }
+  ]
+}
