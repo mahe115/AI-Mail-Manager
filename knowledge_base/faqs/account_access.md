@@ -24,6 +24,7 @@ If you're having issues with 2FA:
 - Use backup codes if available
 - Contact support to disable 2FA temporarily
 
+
 ### Still Having Issues?
 If the above solutions don't work, contact our support team with:
 - Your account email address
