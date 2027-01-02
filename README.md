@@ -32,6 +32,7 @@ Experience the **AI Communication Assistant Dashboard** with a quick preview:
 
 </details>
 
+
 ## 🎥 Dashboard Demo
 
 <p align="center">
