@@ -12,7 +12,7 @@ print("📧 Email Connection Test")
 print("=" * 50)
 
 try:
-    # Test IMAP connection
+    # TO Test IMAP connection
     print(f"Connecting to {config.email.imap_server}:{config.email.imap_port}")
     print(f"Email: {config.email.email}")
     print(f"Password: {'*' * len(config.email.password)}")
