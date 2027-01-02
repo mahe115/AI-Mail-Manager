@@ -28,7 +28,7 @@ try:
     status, mailboxes = mail.list()
     print(f"📁 Found {len(mailboxes)} mailboxes")
     
-    # Select INBOX
+    #Select INBOX
     mail.select('INBOX')
     status, messages = mail.search(None, 'ALL')
     message_count = len(messages[0].split())
