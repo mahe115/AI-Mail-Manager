@@ -11,7 +11,7 @@ import time
 import json
 from typing import Dict, List, Optional
 
-# Page configuration
+#Page configuration
 st.set_page_config(
     page_title="AI Communication Assistant",
     page_icon="🚀",
