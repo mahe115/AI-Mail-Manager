@@ -26,7 +26,7 @@ def main():
 
         print("\n🚀 Backend and frontend are running... Press Ctrl+C to stop.")
 
-        # Keep the main process alive while both subprocesses run
+        # keep the main process alive while both subprocesses run
         flask_process.wait()
         streamlit_process.wait()
 
